@@ -664,3 +664,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(kn): rewrite the newsletter copy as a message, not a translation (#149)
 
 - Release: [2026-11-29-a5d8242](./2026-11-29-a5d8242.md)
+
+## 2026-11-29 — shipment 57a34b1
+
+- feat(hi): rewrite the Hindi surface from the English source (#150)
+
+- Release: [2026-11-29-57a34b1](./2026-11-29-57a34b1.md)
