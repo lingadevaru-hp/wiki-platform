@@ -646,3 +646,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat: overhaul article reading settings (real controls, mobile sheet, soft light) (#146)
 
 - Release: [2026-11-20-6c9ab3f](./2026-11-20-6c9ab3f.md)
+
+## 2026-11-29 — shipment f92d817
+
+- fix(kn): hand-write the Kannada surface and stop term transliteration (#147)
+
+- Release: [2026-11-29-f92d817](./2026-11-29-f92d817.md)
