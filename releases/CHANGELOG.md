@@ -700,3 +700,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(te): rewrite the UI dictionary from the English source (#157)
 
 - Release: [2026-11-29-7428a4c](./2026-11-29-7428a4c.md)
+
+## 2026-11-29 — shipment 7e5660a
+
+- fix(en): tighten the Omarchy meetup article, and stop inline images floating on phones (#158)
+
+- Release: [2026-11-29-7e5660a](./2026-11-29-7e5660a.md)
