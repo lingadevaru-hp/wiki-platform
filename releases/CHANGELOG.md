@@ -658,3 +658,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(privacy): remove age, place, institution and degree from every locale (#148)
 
 - Release: [2026-11-29-ee93c20](./2026-11-29-ee93c20.md)
+
+## 2026-11-29 — shipment a5d8242
+
+- feat(kn): rewrite the newsletter copy as a message, not a translation (#149)
+
+- Release: [2026-11-29-a5d8242](./2026-11-29-a5d8242.md)
