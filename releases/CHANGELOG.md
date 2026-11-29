@@ -706,3 +706,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(en): tighten the Omarchy meetup article, and stop inline images floating on phones (#158)
 
 - Release: [2026-11-29-7e5660a](./2026-11-29-7e5660a.md)
+
+## 2026-11-29 — shipment 5f6e6c9
+
+- feat(hero): the wordmark follows the language on every subdomain (#159)
+
+- Release: [2026-11-29-5f6e6c9](./2026-11-29-5f6e6c9.md)
