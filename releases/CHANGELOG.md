@@ -652,3 +652,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(kn): hand-write the Kannada surface and stop term transliteration (#147)
 
 - Release: [2026-11-29-f92d817](./2026-11-29-f92d817.md)
+
+## 2026-11-29 — shipment ee93c20
+
+- fix(privacy): remove age, place, institution and degree from every locale (#148)
+
+- Release: [2026-11-29-ee93c20](./2026-11-29-ee93c20.md)
