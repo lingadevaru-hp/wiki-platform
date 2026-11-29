@@ -670,3 +670,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(hi): rewrite the Hindi surface from the English source (#150)
 
 - Release: [2026-11-29-57a34b1](./2026-11-29-57a34b1.md)
+
+## 2026-11-29 — shipment 4af59f9
+
+- feat(gu): rewrite the Gujarati surface from the English source (#152)
+
+- Release: [2026-11-29-4af59f9](./2026-11-29-4af59f9.md)
