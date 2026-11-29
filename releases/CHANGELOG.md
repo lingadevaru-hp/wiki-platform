@@ -676,3 +676,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(ja): rewrite the Japanese surface from the English source (#153)
 
 - Release: [2026-11-29-abf2b02](./2026-11-29-abf2b02.md)
+
+## 2026-11-29 — shipment a3a2795
+
+- feat(ml): rewrite every article from the English source (#154)
+
+- Release: [2026-11-29-a3a2795](./2026-11-29-a3a2795.md)
