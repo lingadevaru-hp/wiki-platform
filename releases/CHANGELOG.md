@@ -712,3 +712,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(hero): the wordmark follows the language on every subdomain (#159)
 
 - Release: [2026-11-29-5f6e6c9](./2026-11-29-5f6e6c9.md)
+
+## 2026-11-29 — shipment 3f19d4f
+
+- feat(hero): Japanese wordmark — トーシャン (#160)
+
+- Release: [2026-11-29-3f19d4f](./2026-11-29-3f19d4f.md)
