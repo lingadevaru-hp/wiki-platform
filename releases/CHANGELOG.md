@@ -724,3 +724,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix: close the holes the four audits found, and fix what a reader hits (#161)
 
 - Release: [2026-11-29-c529200](./2026-11-29-c529200.md)
+
+## 2026-11-29 — shipment de9a68b
+
+- fix(build): declare SEO.noindex and match SmtpError's two-argument constructor (#162)
+
+- Release: [2026-11-29-de9a68b](./2026-11-29-de9a68b.md)
