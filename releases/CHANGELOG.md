@@ -688,3 +688,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(ml): rewrite the UI dictionary from the English source (#155)
 
 - Release: [2026-11-29-99d8299](./2026-11-29-99d8299.md)
+
+## 2026-11-29 — shipment 1ee39ed
+
+- feat(te): rewrite every article from the English source (#156)
+
+- Release: [2026-11-29-1ee39ed](./2026-11-29-1ee39ed.md)
