@@ -718,3 +718,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(hero): Japanese wordmark — トーシャン (#160)
 
 - Release: [2026-11-29-3f19d4f](./2026-11-29-3f19d4f.md)
+
+## 2026-11-29 — shipment c529200
+
+- fix: close the holes the four audits found, and fix what a reader hits (#161)
+
+- Release: [2026-11-29-c529200](./2026-11-29-c529200.md)
