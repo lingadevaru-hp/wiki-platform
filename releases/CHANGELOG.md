@@ -730,3 +730,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(build): declare SEO.noindex and match SmtpError's two-argument constructor (#162)
 
 - Release: [2026-11-29-de9a68b](./2026-11-29-de9a68b.md)
+
+## 2026-11-30 — shipment 34c67b9
+
+- fix: locale race, storage throws, CSP frame-src, media secret, modal layering (#163)
+
+- Release: [2026-11-30-34c67b9](./2026-11-30-34c67b9.md)
