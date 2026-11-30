@@ -742,3 +742,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(i18n): every index title now matches its article, and two English titles translated (#164)
 
 - Release: [2026-11-30-63d465f](./2026-11-30-63d465f.md)
+
+## 2026-11-30 — shipment c8fc417
+
+- fix(slop): remove placeholder photos, emoji UI, focus glow; localise the palette (#165)
+
+- Release: [2026-11-30-c8fc417](./2026-11-30-c8fc417.md)
