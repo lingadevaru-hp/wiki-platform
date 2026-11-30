@@ -736,3 +736,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix: locale race, storage throws, CSP frame-src, media secret, modal layering (#163)
 
 - Release: [2026-11-30-34c67b9](./2026-11-30-34c67b9.md)
+
+## 2026-11-30 — shipment 63d465f
+
+- fix(i18n): every index title now matches its article, and two English titles translated (#164)
+
+- Release: [2026-11-30-63d465f](./2026-11-30-63d465f.md)
