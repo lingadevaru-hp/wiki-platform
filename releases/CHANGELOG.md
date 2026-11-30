@@ -766,3 +766,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(newsletter): double opt-in behind a flag, plus the meetup tidy in every locale (#168)
 
 - Release: [2026-11-30-2df26dc](./2026-11-30-2df26dc.md)
+
+## 2026-11-30 — shipment 7d988ca
+
+- fix(build): close the two braces the conflict resolution ate (#169)
+
+- Release: [2026-11-30-7d988ca](./2026-11-30-7d988ca.md)
