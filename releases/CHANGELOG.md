@@ -754,3 +754,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(a11y,links,schema): palette and viewer focus traps, no off-site rewrite, one breadcrumb (#166)
 
 - Release: [2026-11-30-c73ffc3](./2026-11-30-c73ffc3.md)
+
+## 2026-11-30 — shipment bc092d8
+
+- fix(newsletter): close the enumeration oracle, add a per-IP signup cooldown (#167)
+
+- Release: [2026-11-30-bc092d8](./2026-11-30-bc092d8.md)
