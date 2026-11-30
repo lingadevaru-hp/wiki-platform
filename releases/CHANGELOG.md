@@ -748,3 +748,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(slop): remove placeholder photos, emoji UI, focus glow; localise the palette (#165)
 
 - Release: [2026-11-30-c8fc417](./2026-11-30-c8fc417.md)
+
+## 2026-11-30 — shipment c73ffc3
+
+- fix(a11y,links,schema): palette and viewer focus traps, no off-site rewrite, one breadcrumb (#166)
+
+- Release: [2026-11-30-c73ffc3](./2026-11-30-c73ffc3.md)
