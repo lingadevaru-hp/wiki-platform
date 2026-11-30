@@ -760,3 +760,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(newsletter): close the enumeration oracle, add a per-IP signup cooldown (#167)
 
 - Release: [2026-11-30-bc092d8](./2026-11-30-bc092d8.md)
+
+## 2026-11-30 — shipment 2df26dc
+
+- feat(newsletter): double opt-in behind a flag, plus the meetup tidy in every locale (#168)
+
+- Release: [2026-11-30-2df26dc](./2026-11-30-2df26dc.md)
