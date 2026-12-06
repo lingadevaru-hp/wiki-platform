@@ -772,3 +772,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(build): close the two braces the conflict resolution ate (#169)
 
 - Release: [2026-11-30-7d988ca](./2026-11-30-7d988ca.md)
+
+## 2026-12-06 — shipment f092a80
+
+- fix(hero): keep the resting wordmark's base band out of the field (#170)
+
+- Release: [2026-12-06-f092a80](./2026-12-06-f092a80.md)
