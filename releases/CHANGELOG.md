@@ -892,3 +892,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(reader): a desktop reading-settings rail that reads properly (#188)
 
 - Release: [2026-12-07-b37c0f2](./2026-12-07-b37c0f2.md)
+
+## 2026-12-07 — shipment 08d990c
+
+- fix(header): one constant row on desktop, overflow last, no duplicates (#189)
+
+- Release: [2026-12-07-08d990c](./2026-12-07-08d990c.md)
