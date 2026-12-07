@@ -862,3 +862,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - chore(ci): re-run the deploy workflow
 
 - Release: [2026-12-07-b3eb370](./2026-12-07-b3eb370.md)
+
+## 2026-12-07 — shipment fcb5f0c
+
+- fix(reader): keep the reading-progress dot as it was (#184)
+
+- Release: [2026-12-07-fcb5f0c](./2026-12-07-fcb5f0c.md)
