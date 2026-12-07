@@ -886,3 +886,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(music): the card is open by default on a desktop screen (#187)
 
 - Release: [2026-12-07-87c0fe8](./2026-12-07-87c0fe8.md)
+
+## 2026-12-07 — shipment b37c0f2
+
+- fix(reader): a desktop reading-settings rail that reads properly (#188)
+
+- Release: [2026-12-07-b37c0f2](./2026-12-07-b37c0f2.md)
