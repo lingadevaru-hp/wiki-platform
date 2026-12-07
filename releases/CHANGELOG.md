@@ -928,3 +928,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(about): drop the note explaining the +wiki tag (#194)
 
 - Release: [2026-12-07-1e97f0e](./2026-12-07-1e97f0e.md)
+
+## 2026-12-07 — shipment 69d4704
+
+- feat(wiki): every address in the prose is a link, and a phone overflow that holds what the row cannot (#195)
+
+- Release: [2026-12-07-69d4704](./2026-12-07-69d4704.md)
