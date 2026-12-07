@@ -910,3 +910,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(landing): a real three-zone header, and one control per destination (#191)
 
 - Release: [2026-12-07-44cb4ca](./2026-12-07-44cb4ca.md)
+
+## 2026-12-07 — shipment c9c56fd
+
+- fix(home): the shelves first, then the featured row; no category pills (#192)
+
+- Release: [2026-12-07-c9c56fd](./2026-12-07-c9c56fd.md)
