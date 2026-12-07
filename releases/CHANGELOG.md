@@ -868,3 +868,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(reader): keep the reading-progress dot as it was (#184)
 
 - Release: [2026-12-07-fcb5f0c](./2026-12-07-fcb5f0c.md)
+
+## 2026-12-07 — shipment 3667c76
+
+- fix(gate): a backtick in a CSS comment ended the template string (#185)
+
+- Release: [2026-12-07-3667c76](./2026-12-07-3667c76.md)
