@@ -838,3 +838,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(header): drop the mark and the name on a phone, give the actions room (#180)
 
 - Release: [2026-12-07-b02aa43](./2026-12-07-b02aa43.md)
+
+## 2026-12-07 — shipment 4d9c424
+
+- feat(reader): articles read in serif by default (#181)
+
+- Release: [2026-12-07-4d9c424](./2026-12-07-4d9c424.md)
