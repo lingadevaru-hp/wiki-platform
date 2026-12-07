@@ -784,3 +784,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(hero): show the word before the canvas arrives, in the reader's script (#171)
 
 - Release: [2026-12-07-0d4cf2c](./2026-12-07-0d4cf2c.md)
+
+## 2026-12-07 — shipment efb81c1
+
+- fix(hero): start the wordmark etch as soon as the engine is ready (#173)
+
+- Release: [2026-12-07-efb81c1](./2026-12-07-efb81c1.md)
