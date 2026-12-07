@@ -940,3 +940,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(about): the contact section is four buttons you press (#196)
 
 - Release: [2026-12-07-a7342e2](./2026-12-07-a7342e2.md)
+
+## 2026-12-07 — shipment 7aca337
+
+- fix(wiki): the about page loads again, and the four icons that matter stay in the row (#197)
+
+- Release: [2026-12-07-7aca337](./2026-12-07-7aca337.md)
