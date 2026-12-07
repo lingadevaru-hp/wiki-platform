@@ -898,3 +898,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(header): one constant row on desktop, overflow last, no duplicates (#189)
 
 - Release: [2026-12-07-08d990c](./2026-12-07-08d990c.md)
+
+## 2026-12-07 — shipment 91220f9
+
+- feat(about): public work instead of a repo list, and a contact section (#190)
+
+- Release: [2026-12-07-91220f9](./2026-12-07-91220f9.md)
