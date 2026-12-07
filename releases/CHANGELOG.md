@@ -778,3 +778,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(hero): keep the resting wordmark's base band out of the field (#170)
 
 - Release: [2026-12-06-f092a80](./2026-12-06-f092a80.md)
+
+## 2026-12-07 — shipment 0d4cf2c
+
+- fix(hero): show the word before the canvas arrives, in the reader's script (#171)
+
+- Release: [2026-12-07-0d4cf2c](./2026-12-07-0d4cf2c.md)
