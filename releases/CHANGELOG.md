@@ -778,3 +778,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(hero): keep the resting wordmark's base band out of the field (#170)
 
 - Release: [2026-12-06-f092a80](./2026-12-06-f092a80.md)
+
+## 2026-12-07 — shipment 212431d
+
+- chore(analytics): remove Microsoft Clarity from the site (#172)
+
+- Release: [2026-12-07-212431d](./2026-12-07-212431d.md)
