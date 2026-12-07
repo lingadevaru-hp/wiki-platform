@@ -808,3 +808,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(music): open to play, pause for real, and show the time (#175)
 
 - Release: [2026-12-07-dc1cd2e](./2026-12-07-dc1cd2e.md)
+
+## 2026-12-07 — shipment b9e69d2
+
+- fix(header): one row, one size, one weight, and no decoration (#176)
+
+- Release: [2026-12-07-b9e69d2](./2026-12-07-b9e69d2.md)
