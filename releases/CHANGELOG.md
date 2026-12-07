@@ -916,3 +916,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(home): the shelves first, then the featured row; no category pills (#192)
 
 - Release: [2026-12-07-c9c56fd](./2026-12-07-c9c56fd.md)
+
+## 2026-12-07 — shipment bd4d443
+
+- fix(landing): a nav that mirrors the shelves, on one gutter and one scale (#193)
+
+- Release: [2026-12-07-bd4d443](./2026-12-07-bd4d443.md)
