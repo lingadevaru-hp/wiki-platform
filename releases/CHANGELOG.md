@@ -844,3 +844,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(reader): articles read in serif by default (#181)
 
 - Release: [2026-12-07-4d9c424](./2026-12-07-4d9c424.md)
+
+## 2026-12-07 — shipment f0e8c8d
+
+- fix(header): a music button on every page, and even optical sizes (#182)
+
+- Release: [2026-12-07-f0e8c8d](./2026-12-07-f0e8c8d.md)
