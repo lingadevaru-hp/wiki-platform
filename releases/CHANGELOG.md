@@ -856,3 +856,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(music,gate): a seek bar that takes the finger, and no focus halos (#183)
 
 - Release: [2026-12-07-15c5189](./2026-12-07-15c5189.md)
+
+## 2026-12-07 — shipment b3eb370
+
+- chore(ci): re-run the deploy workflow
+
+- Release: [2026-12-07-b3eb370](./2026-12-07-b3eb370.md)
