@@ -850,3 +850,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(header): a music button on every page, and even optical sizes (#182)
 
 - Release: [2026-12-07-f0e8c8d](./2026-12-07-f0e8c8d.md)
+
+## 2026-12-07 — shipment 15c5189
+
+- fix(music,gate): a seek bar that takes the finger, and no focus halos (#183)
+
+- Release: [2026-12-07-15c5189](./2026-12-07-15c5189.md)
