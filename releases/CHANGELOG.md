@@ -904,3 +904,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(about): public work instead of a repo list, and a contact section (#190)
 
 - Release: [2026-12-07-91220f9](./2026-12-07-91220f9.md)
+
+## 2026-12-07 — shipment 44cb4ca
+
+- fix(landing): a real three-zone header, and one control per destination (#191)
+
+- Release: [2026-12-07-44cb4ca](./2026-12-07-44cb4ca.md)
