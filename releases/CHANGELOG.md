@@ -880,3 +880,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(header): even spacing across the row, not a void in the middle (#186)
 
 - Release: [2026-12-07-051a8f3](./2026-12-07-051a8f3.md)
+
+## 2026-12-07 — shipment 87c0fe8
+
+- feat(music): the card is open by default on a desktop screen (#187)
+
+- Release: [2026-12-07-87c0fe8](./2026-12-07-87c0fe8.md)
