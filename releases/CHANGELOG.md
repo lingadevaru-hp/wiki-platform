@@ -934,3 +934,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(wiki): every address in the prose is a link, and a phone overflow that holds what the row cannot (#195)
 
 - Release: [2026-12-07-69d4704](./2026-12-07-69d4704.md)
+
+## 2026-12-07 — shipment a7342e2
+
+- feat(about): the contact section is four buttons you press (#196)
+
+- Release: [2026-12-07-a7342e2](./2026-12-07-a7342e2.md)
