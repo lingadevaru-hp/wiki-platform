@@ -796,3 +796,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(music): a song button that opens the player, closed by default (#174)
 
 - Release: [2026-12-07-29eb414](./2026-12-07-29eb414.md)
+
+## 2026-12-07 — shipment 4d3559c
+
+- ci: handle rewritten history ranges in mirror-platform script (#132)
+
+- Release: [2026-12-07-4d3559c](./2026-12-07-4d3559c.md)
