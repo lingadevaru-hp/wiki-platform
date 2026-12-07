@@ -802,3 +802,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - ci: handle rewritten history ranges in mirror-platform script (#132)
 
 - Release: [2026-12-07-4d3559c](./2026-12-07-4d3559c.md)
+
+## 2026-12-07 — shipment dc1cd2e
+
+- feat(music): open to play, pause for real, and show the time (#175)
+
+- Release: [2026-12-07-dc1cd2e](./2026-12-07-dc1cd2e.md)
