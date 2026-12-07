@@ -814,3 +814,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(header): one row, one size, one weight, and no decoration (#176)
 
 - Release: [2026-12-07-b9e69d2](./2026-12-07-b9e69d2.md)
+
+## 2026-12-07 — shipment 7fbf7cd
+
+- fix(reader): medium by default, settings on every article, and the audited slop (#177)
+
+- Release: [2026-12-07-7fbf7cd](./2026-12-07-7fbf7cd.md)
