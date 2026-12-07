@@ -790,3 +790,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(hero): start the wordmark etch as soon as the engine is ready (#173)
 
 - Release: [2026-12-07-efb81c1](./2026-12-07-efb81c1.md)
+
+## 2026-12-07 — shipment 29eb414
+
+- feat(music): a song button that opens the player, closed by default (#174)
+
+- Release: [2026-12-07-29eb414](./2026-12-07-29eb414.md)
