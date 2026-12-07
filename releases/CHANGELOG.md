@@ -820,3 +820,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(reader): medium by default, settings on every article, and the audited slop (#177)
 
 - Release: [2026-12-07-7fbf7cd](./2026-12-07-7fbf7cd.md)
+
+## 2026-12-07 — shipment fd85211
+
+- fix(music,hero): system media controls, no knob, word up in a second (#178)
+
+- Release: [2026-12-07-fd85211](./2026-12-07-fd85211.md)
