@@ -874,3 +874,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(gate): a backtick in a CSS comment ended the template string (#185)
 
 - Release: [2026-12-07-3667c76](./2026-12-07-3667c76.md)
+
+## 2026-12-07 — shipment 051a8f3
+
+- fix(header): even spacing across the row, not a void in the middle (#186)
+
+- Release: [2026-12-07-051a8f3](./2026-12-07-051a8f3.md)
