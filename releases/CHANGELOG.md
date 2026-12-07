@@ -922,3 +922,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(landing): a nav that mirrors the shelves, on one gutter and one scale (#193)
 
 - Release: [2026-12-07-bd4d443](./2026-12-07-bd4d443.md)
+
+## 2026-12-07 — shipment 1e97f0e
+
+- fix(about): drop the note explaining the +wiki tag (#194)
+
+- Release: [2026-12-07-1e97f0e](./2026-12-07-1e97f0e.md)
