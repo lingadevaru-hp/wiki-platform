@@ -826,3 +826,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(music,hero): system media controls, no knob, word up in a second (#178)
 
 - Release: [2026-12-07-fd85211](./2026-12-07-fd85211.md)
+
+## 2026-12-07 — shipment 5cdfc50
+
+- fix(gate,music): plain check page, and a seek that sticks (#179)
+
+- Release: [2026-12-07-5cdfc50](./2026-12-07-5cdfc50.md)
