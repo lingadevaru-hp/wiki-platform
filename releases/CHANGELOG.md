@@ -970,3 +970,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): the cross-check findings — clipped sections, dead cards, print title (#201)
 
 - Release: [2026-12-08-8711af8](./2026-12-08-8711af8.md)
+
+## 2026-12-08 — shipment f79deb7
+
+- fix(wiki): the video's sound button moves to the bottom-right corner (#202)
+
+- Release: [2026-12-08-f79deb7](./2026-12-08-f79deb7.md)
