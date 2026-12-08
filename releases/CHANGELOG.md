@@ -964,3 +964,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): article chrome, reading settings and tables — the phone pass (#200)
 
 - Release: [2026-12-08-c13106a](./2026-12-08-c13106a.md)
+
+## 2026-12-08 — shipment 8711af8
+
+- fix(wiki): the cross-check findings — clipped sections, dead cards, print title (#201)
+
+- Release: [2026-12-08-8711af8](./2026-12-08-8711af8.md)
