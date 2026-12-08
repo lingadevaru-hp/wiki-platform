@@ -952,3 +952,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): the FOSS Coin video's sound button sits on the video, and the cards under it line up (#198)
 
 - Release: [2026-12-08-7a1536e](./2026-12-08-7a1536e.md)
+
+## 2026-12-08 — shipment db22d02
+
+- fix(wiki): article page chrome on a phone — one chat button, one Buy Now, an arrow that waits, an even settings sheet (#199)
+
+- Release: [2026-12-08-db22d02](./2026-12-08-db22d02.md)
