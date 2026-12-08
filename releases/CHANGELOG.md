@@ -958,3 +958,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): article page chrome on a phone — one chat button, one Buy Now, an arrow that waits, an even settings sheet (#199)
 
 - Release: [2026-12-08-db22d02](./2026-12-08-db22d02.md)
+
+## 2026-12-08 — shipment c13106a
+
+- fix(wiki): article chrome, reading settings and tables — the phone pass (#200)
+
+- Release: [2026-12-08-c13106a](./2026-12-08-c13106a.md)
