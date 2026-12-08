@@ -946,3 +946,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): the about page loads again, and the four icons that matter stay in the row (#197)
 
 - Release: [2026-12-07-7aca337](./2026-12-07-7aca337.md)
+
+## 2026-12-08 — shipment 7a1536e
+
+- fix(wiki): the FOSS Coin video's sound button sits on the video, and the cards under it line up (#198)
+
+- Release: [2026-12-08-7a1536e](./2026-12-08-7a1536e.md)
