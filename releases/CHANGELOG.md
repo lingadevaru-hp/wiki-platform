@@ -1024,3 +1024,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): the contents list sits above the lead and sticks under the header (#210)
 
 - Release: [2026-12-09-3ad5b12](./2026-12-09-3ad5b12.md)
+
+## 2026-12-09 — shipment 4c280f6
+
+- feat(wiki): the related list scrolls inside its card, and Copy confirms in place (#211)
+
+- Release: [2026-12-09-4c280f6](./2026-12-09-4c280f6.md)
