@@ -976,3 +976,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): the video's sound button moves to the bottom-right corner (#202)
 
 - Release: [2026-12-08-f79deb7](./2026-12-08-f79deb7.md)
+
+## 2026-12-09 — shipment c2d7276
+
+- fix(wiki): tables are tables again, on every screen (#203)
+
+- Release: [2026-12-09-c2d7276](./2026-12-09-c2d7276.md)
