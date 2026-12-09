@@ -1030,3 +1030,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(wiki): the related list scrolls inside its card, and Copy confirms in place (#211)
 
 - Release: [2026-12-09-4c280f6](./2026-12-09-4c280f6.md)
+
+## 2026-12-09 — shipment 9cbf386
+
+- feat(wiki): the overflow menu is a sheet on a phone, a menu above it, and four items instead of eight (#212)
+
+- Release: [2026-12-09-9cbf386](./2026-12-09-9cbf386.md)
