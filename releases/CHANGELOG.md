@@ -1006,3 +1006,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): infobox links are links, and the table grid is actually visible (#207)
 
 - Release: [2026-12-09-25d8708](./2026-12-09-25d8708.md)
+
+## 2026-12-09 — shipment d4d9d41
+
+- fix(wiki): related pages have edges again, titles balance, and no article leaves a half-empty action row (#208)
+
+- Release: [2026-12-09-d4d9d41](./2026-12-09-d4d9d41.md)
