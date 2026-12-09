@@ -1018,3 +1018,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): the contents block is a list of rows, not a run of loose links (#209)
 
 - Release: [2026-12-09-20ed63e](./2026-12-09-20ed63e.md)
+
+## 2026-12-09 — shipment 3ad5b12
+
+- fix(wiki): the contents list sits above the lead and sticks under the header (#210)
+
+- Release: [2026-12-09-3ad5b12](./2026-12-09-3ad5b12.md)
