@@ -1036,3 +1036,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(wiki): the overflow menu is a sheet on a phone, a menu above it, and four items instead of eight (#212)
 
 - Release: [2026-12-09-9cbf386](./2026-12-09-9cbf386.md)
+
+## 2026-12-09 — shipment e56b952
+
+- fix(wiki): the phone sheet was rendering 350px above the screen (#213)
+
+- Release: [2026-12-09-e56b952](./2026-12-09-e56b952.md)
