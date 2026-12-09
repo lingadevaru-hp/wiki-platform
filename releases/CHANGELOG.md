@@ -1012,3 +1012,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): related pages have edges again, titles balance, and no article leaves a half-empty action row (#208)
 
 - Release: [2026-12-09-d4d9d41](./2026-12-09-d4d9d41.md)
+
+## 2026-12-09 — shipment 20ed63e
+
+- fix(wiki): the contents block is a list of rows, not a run of loose links (#209)
+
+- Release: [2026-12-09-20ed63e](./2026-12-09-20ed63e.md)
