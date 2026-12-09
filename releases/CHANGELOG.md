@@ -1048,3 +1048,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): the menu is a portal now, because a phone's pixel ratio broke the old one (#214)
 
 - Release: [2026-12-09-3ce7bb4](./2026-12-09-3ce7bb4.md)
+
+## 2026-12-09 — shipment a633dad
+
+- feat(wiki): the overflow menu is an island that drops from the button (#215)
+
+- Release: [2026-12-09-a633dad](./2026-12-09-a633dad.md)
