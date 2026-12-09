@@ -994,3 +994,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): numeric columns right-align, dates stop wrapping, the pin keeps its stripe (#205)
 
 - Release: [2026-12-09-aa025e2](./2026-12-09-aa025e2.md)
+
+## 2026-12-09 — shipment d622e9e
+
+- feat(wiki): the Omarchy meetup's two sources are icon buttons at the top (#206)
+
+- Release: [2026-12-09-d622e9e](./2026-12-09-d622e9e.md)
