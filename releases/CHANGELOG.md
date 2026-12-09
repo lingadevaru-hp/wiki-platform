@@ -1000,3 +1000,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(wiki): the Omarchy meetup's two sources are icon buttons at the top (#206)
 
 - Release: [2026-12-09-d622e9e](./2026-12-09-d622e9e.md)
+
+## 2026-12-09 — shipment 25d8708
+
+- fix(wiki): infobox links are links, and the table grid is actually visible (#207)
+
+- Release: [2026-12-09-25d8708](./2026-12-09-25d8708.md)
