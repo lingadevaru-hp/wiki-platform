@@ -982,3 +982,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(wiki): tables are tables again, on every screen (#203)
 
 - Release: [2026-12-09-c2d7276](./2026-12-09-c2d7276.md)
+
+## 2026-12-09 — shipment c77f5e8
+
+- fix(wiki): the table now follows the researched spec (#204)
+
+- Release: [2026-12-09-c77f5e8](./2026-12-09-c77f5e8.md)
