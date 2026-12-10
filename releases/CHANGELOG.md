@@ -1102,3 +1102,10 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(domains): serve lingadevaru.net and its language subdomains too
 
 - Release: [2026-12-10-93a7629](./2026-12-10-93a7629.md)
+
+## 2026-12-10 — shipment d461b58
+
+- Merge pull request #222 from lingadevaru-hp/fix/net-images-and-chat
+- fix(domains): images on .net, and the chat panel on the reader's domain
+
+- Release: [2026-12-10-d461b58](./2026-12-10-d461b58.md)
