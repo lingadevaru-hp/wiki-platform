@@ -1088,3 +1088,10 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(narration): open the player on press, and make its controls look like controls
 
 - Release: [2026-12-10-1d78b1a](./2026-12-10-1d78b1a.md)
+
+## 2026-12-10 — shipment 0354b45
+
+- Merge pull request #220 from lingadevaru-hp/fix/narration-permanent-panel
+- fix(narration): keep the controls on screen, and let the list slide
+
+- Release: [2026-12-10-0354b45](./2026-12-10-0354b45.md)
