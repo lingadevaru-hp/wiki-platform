@@ -1068,3 +1068,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(narration): rebuild the reader around how people actually listen
 
 - Release: [2026-12-10-6715781](./2026-12-10-6715781.md)
+
+## 2026-12-10 — shipment 3ff312f
+
+- fix(narration): type the clip durations and move the effects below their state
+
+- Release: [2026-12-10-3ff312f](./2026-12-10-3ff312f.md)
