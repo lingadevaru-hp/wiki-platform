@@ -1061,3 +1061,10 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(about): play pre-generated studio narration from the Listen button
 
 - Release: [2026-12-10-b092a17](./2026-12-10-b092a17.md)
+
+## 2026-12-10 — shipment 6715781
+
+- Merge pull request #217 from lingadevaru-hp/feat/narration-player
+- feat(narration): rebuild the reader around how people actually listen
+
+- Release: [2026-12-10-6715781](./2026-12-10-6715781.md)
