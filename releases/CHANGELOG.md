@@ -1074,3 +1074,10 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(narration): type the clip durations and move the effects below their state
 
 - Release: [2026-12-10-3ff312f](./2026-12-10-3ff312f.md)
+
+## 2026-12-10 — shipment fbfb599
+
+- Merge pull request #218 from lingadevaru-hp/fix/narration-tables-and-underline
+- fix(narration): stop reading tables, cross each paragraph once, start anywhere
+
+- Release: [2026-12-10-fbfb599](./2026-12-10-fbfb599.md)
