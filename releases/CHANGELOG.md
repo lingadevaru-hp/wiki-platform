@@ -1081,3 +1081,10 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(narration): stop reading tables, cross each paragraph once, start anywhere
 
 - Release: [2026-12-10-fbfb599](./2026-12-10-fbfb599.md)
+
+## 2026-12-10 — shipment 1d78b1a
+
+- Merge pull request #219 from lingadevaru-hp/fix/narration-player-affordance
+- fix(narration): open the player on press, and make its controls look like controls
+
+- Release: [2026-12-10-1d78b1a](./2026-12-10-1d78b1a.md)
