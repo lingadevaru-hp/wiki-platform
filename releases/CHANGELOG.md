@@ -1054,3 +1054,10 @@ Chronological record of shipments. Details per release in `releases/`.
 - feat(wiki): the overflow menu is an island that drops from the button (#215)
 
 - Release: [2026-12-09-a633dad](./2026-12-09-a633dad.md)
+
+## 2026-12-10 — shipment b092a17
+
+- Merge pull request #216 from lingadevaru-hp/feat/about-narration
+- feat(about): play pre-generated studio narration from the Listen button
+
+- Release: [2026-12-10-b092a17](./2026-12-10-b092a17.md)
