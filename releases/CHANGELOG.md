@@ -1095,3 +1095,10 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(narration): keep the controls on screen, and let the list slide
 
 - Release: [2026-12-10-0354b45](./2026-12-10-0354b45.md)
+
+## 2026-12-10 — shipment 93a7629
+
+- Merge pull request #221 from lingadevaru-hp/feat/second-domain-net
+- feat(domains): serve lingadevaru.net and its language subdomains too
+
+- Release: [2026-12-10-93a7629](./2026-12-10-93a7629.md)
