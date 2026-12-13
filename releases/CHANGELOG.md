@@ -1109,3 +1109,10 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(domains): images on .net, and the chat panel on the reader's domain
 
 - Release: [2026-12-10-d461b58](./2026-12-10-d461b58.md)
+
+## 2026-12-13 — shipment 632393b
+
+- Merge pull request #223 from lingadevaru-hp/fix/csp-chat-on-net
+- fix(csp): let the chat panel frame the chat app on .net
+
+- Release: [2026-12-13-632393b](./2026-12-13-632393b.md)
