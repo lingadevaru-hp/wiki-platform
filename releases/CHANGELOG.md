@@ -1116,3 +1116,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - fix(csp): let the chat panel frame the chat app on .net
 
 - Release: [2026-12-13-632393b](./2026-12-13-632393b.md)
+
+## 2026-12-14 — shipment f3e5a64
+
+- Remove LinkedIn from the site
+
+- Release: [2026-12-14-f3e5a64](./2026-12-14-f3e5a64.md)
