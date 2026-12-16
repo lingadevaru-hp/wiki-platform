@@ -1122,3 +1122,9 @@ Chronological record of shipments. Details per release in `releases/`.
 - Remove LinkedIn from the site
 
 - Release: [2026-12-14-f3e5a64](./2026-12-14-f3e5a64.md)
+
+## 2026-12-16 — shipment 0546c7c
+
+- fix(chat): let the panel's voice call ask for the microphone (#224)
+
+- Release: [2026-12-16-0546c7c](./2026-12-16-0546c7c.md)
